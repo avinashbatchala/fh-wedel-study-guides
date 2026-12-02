@@ -1,6 +1,8 @@
 > **Scope:** loss landscapes, gradient descent (batch/stochastic/mini-batch), learning rate, momentum, local minima and saddle points, overfitting/underfitting, bias–variance, L2 regularization and weight decay, dropout, early stopping, batch normalisation.
+>
 > **Sources:** `WS2024/AAI4.4.pdf` slides 6, 15, 17, 24–26 (dropout, errors, learning rate); `Ref/deeplearningbook/07_regularization.pdf`, `08_sgd_and_cost_structure.pdf`, `08_batch_norm.pdf`, `08_dls_2016.pdf` (**all book**); exams 2019–2025.
 > **No dedicated Part-2 slide deck exists in this vault** for optimization/regularization — content comes from the Deep Learning book decks plus the dropout/error slides of `AAI4.4`. Everything of that origin is marked **[book]**; standard practice that is in *neither* source is marked **[general]**.
+>
 > **Exam weight:** never a whole task of its own; appears as (a) a **dropout** question (2 EC), (b) the **learning rate** inside a backprop update task, (c) "is the minimised error training or test error".
 
 ---

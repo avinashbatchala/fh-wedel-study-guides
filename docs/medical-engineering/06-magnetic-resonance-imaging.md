@@ -1,5 +1,7 @@
 > **Scope:** nuclear spin and precession; the Larmor frequency; B0 and the superconducting magnet; gradient coils and spatial encoding; RF coils and resonance; T1 and T2 relaxation; signal acquisition and Fourier reconstruction; components; advantages and disadvantages vs CT; safety.
+>
 > **Sources:** `05/ME-WS2025-05-handout.pdf` **pages 19–44 only** (printed slides 144–169, script 4.5 parts 1–2); the **MRI block** of `05/ME-WS2025-05-Exercises.pdf` + `…-Solutions.pdf` (7 of 17 questions); `ME-WS2025-TestExam-Solutions.pdf` item 1.10.
+>
 > **Exam weight:** Exercise 1 item **1.10** (CT vs MRI soft tissue) and seven week-5 questions — oxygen myth, precession, T1, components, gradient-coil temperature, spatial resolution, disadvantages. MRI is also a likely source for a 25-point imaging section.
 
 ---

@@ -1,5 +1,7 @@
 > **Scope:** why a distributed system needs time (the `make` example); clock skew, drift and deviation rate; UTC and its sources; Cristian's algorithm and its ±RTT/2 bound; the Berkeley algorithm and its averaging; NTP briefly; Lamport logical clocks and the clock condition; vector clocks and causality.
+>
 > **Sources:** `DS_07_Synchronisation.pdf` (21 slides, all read), `Exercise_10.pdf` (Cristian in Erlang), exams WS 2019/20 Ex 5 and WS 2020/21 Ex 4, Tanenbaum & Van Steen ch. 6 for NTP details and vector-clock construction (marked `[book]`).
+>
 > **Exam weight:** **2 of 3** papers, **6 points each** — and both papers ask the *identical* task: Berkeley idea with drawing (4 pts) + which time values are exchanged and why (2 pts). WS 2021/22 has no synchronisation task. Berkeley is the guaranteed sub-question if this chapter appears.
 
 ---

@@ -1,5 +1,7 @@
 > **Scope:** an index and question bank of **the only exam artefact** plus every weekly exercise question, with the lecturer's sample answers.
+>
 > **Sources:** `ME-WS2025-TestExam.pdf` (3 pp) + `ME-WS2025-TestExam-Solutions.pdf` (5 pp), the nine exercise sheets in `01`–`09` and their nine solution PDFs, `ME-00-handout.pdf`, and the chapter notes [01](01-introduction-to-medical-engineering-and-informatics.md)–[11](11-segmentation-and-morphometry.md).
+>
 > **Hard fact:** there is **exactly ONE test exam and NO past final exam**. The weekly exercises and the test exam come with **sample solutions from the lecturer** — those are the only authoritative answers in this course. Everything else in this note is derived and marked as such.
 
 ---

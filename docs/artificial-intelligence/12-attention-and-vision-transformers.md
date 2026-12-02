@@ -1,5 +1,7 @@
 > **Scope:** the seq2seq bottleneck, attention (queries/keys/values, scaled dot-product), self-attention, masking, multi-head attention, the transformer block (residual + layer norm + MLP), positional encoding, transfer learning, and the Vision Transformer (patches, CLS token, head) incl. Swin/iGPT.
+>
 > **Sources:** `WS25/part_3_handouts.pdf` §5.1–5.4 (printed pp. 147–176; PDF pages 62–91), `WS25/part_3_ex_solutions.pdf` (Exercise III solutions), `WS25/KI-WS2025-03-04-Exercise.pdf`, `WS25/class slides/WS2024/AAI4.4_Natural_Language_Processing.pdf` (Prof. **Annuth** — motivation only, **different lecturer's slides**), exams.
+>
 > **Exam weight:** Part 3 — Exercise III (attention weights, context vector, attention vs. self-attention, order permutation, RNN vs. self-attention, ViT data hunger). **No old Part-1 paper asks an attention question** — the exercise sheet is the best predictor.
 
 ---

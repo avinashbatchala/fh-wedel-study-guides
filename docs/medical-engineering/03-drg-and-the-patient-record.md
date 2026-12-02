@@ -1,5 +1,7 @@
 > **Scope:** why DRGs exist; the DRG idea and the German system; relative weight, case mix, case-mix index, base rate; the DRG payment formula; length-of-stay bounds; the patient record and its three structures; SOAP; uses of the record; computer-based records.
+>
 > **Sources:** `03/ME-WS2025-03-handout.pdf` (26 pages, printed slides 70–95), `03/ME-WS2025-03-Exercises.pdf` + `…-Solutions.pdf` (10 questions, incl. two calculations), `ME-WS2025-TestExam.pdf` p. 3 and `…-Solutions.pdf` (question 2.1, **5 pts**).
+>
 > **Exam weight:** **test-exam question 2.1 is DRG (2 + 2 + 1 = 5 points)** — this is one of the two most likely 25-point section questions (the other is windowing, chapter 09). Treat the DRG block as high priority.
 
 ---

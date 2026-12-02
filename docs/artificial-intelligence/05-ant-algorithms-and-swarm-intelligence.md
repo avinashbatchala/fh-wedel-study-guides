@@ -1,5 +1,7 @@
 > **Scope:** swarm intelligence and emergent behaviour; natural ant behaviour; pheromones, reinforcement and evaporation; dynamic routing; Ant-Based Control (ABC) with pheromone tables; Ant Colony Optimization (ACO) for the TSP; (C)VRP and time windows; when to use ant algorithms.
+>
 > **Sources:** `AI5.1.pdf` (17 slides), `AI5.2.pdf` (19 slides), WS 2024 variants `AAI5.1/5.2/5.3/5.3example`, `AISummary_1.pdf` ch. 5, reference papers (`SwarmIntelligenceSystemsTeodorovic`, `Iwanowski-Walther`), exams 2015–2026.
+>
 > **Exam weight:** 1–7 points in almost every exam, almost always as one or two tasks — usually an **ABC table update** or a **TSP/pheromone computation**, plus a "when/why ants" discussion.
 > **Excluded:** `AI5.1ext.pdf` was not covered in class and is **not exam-relevant** (official summary, slide 3).
 

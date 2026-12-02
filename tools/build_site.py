@@ -185,6 +185,18 @@ def convert_callouts(text: str) -> str:
     return "\n".join(out)
 
 
+def normalize_blockquotes(text: str) -> str:
+    """Give the chapter-intro meta lines their own paragraph."""
+    out: list[str] = []
+    for line in text.split("\n"):
+        if re.match(r"^>\s*\*\*(Sources|Exam weight|Note|Hard fact):\*\*", line) and out:
+            previous = out[-1].strip()
+            if previous.startswith(">") and previous != ">":
+                out.append(">")
+        out.append(line)
+    return "\n".join(out)
+
+
 def normalize_display_math(text: str) -> str:
     """Put blank lines around `$$...$$` blocks.
 
@@ -333,6 +345,7 @@ class LinkResolver:
             if is_code:
                 chunks.append(chunk)
                 continue
+            chunk = normalize_blockquotes(chunk)
             chunk = normalize_display_math(chunk)
             chunk = convert_callouts(chunk)
             chunk = convert_anchors(chunk)

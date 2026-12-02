@@ -1,6 +1,8 @@
 > **Scope:** convolutional layers, kernels and feature maps, stride, padding, output sizes, receptive fields, parameter sharing, pooling, activations/batch norm, parameter counting, and the architecture line AlexNet → ZFNet → VGG → GoogLeNet → ResNet → efficient CNNs.
+>
 > **Sources:** `WS25/KI-WS2025-02-Exercise.pdf` (Exercise II — the only CNN question set in the vault), `WS25/part_3_ex_solutions.pdf` (Exercise I/III solutions and the test exam; Exercise II has **no** solution page), `WS25/KI-WS2025-00-Handout.pdf` (5-page part-3 summary), `Ref/deeplearningbook/09_conv.pdf` (**[book]**), `WS25/KI-WS2025-Test-Exam(-Solution).pdf`.
 > **⚠ Missing source:** the CNN lecture slides themselves (sections 2 and 3 of `part_3_handouts.pdf`) are **not in this vault** — the deck jumps from 1.3 Classification straight to 5.1 Attention. Everything below therefore comes from the **exercise sheet**, the 5-page summary, and the **Deep Learning book**; book-derived content is marked **[book]**, standard practice **[general]**. Nothing is attributed to a slide that does not exist.
+>
 > **Exam weight:** Part 3 — True/False items (stride, max pooling, receptive field), Exercise 2 (sigmoid limits, filters↔biases, batch norm) and Exercise 3 (parameter counts).
 
 ---

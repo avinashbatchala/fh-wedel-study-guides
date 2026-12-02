@@ -1,5 +1,7 @@
 > **Scope:** propositional and predicate logic as the basis, the goal and limits of logic programming, Horn clauses, Prolog syntax and operators, facts/rules/queries, unification, resolution, backtracking, recursion and infinite loops, formula conversion, query tracing.
+>
 > **Sources:** `AI2.pdf` (19 slides), `AAI2.pdf` (WS 2024 variant, 2 extra slides), `AISummary_1.pdf` (chapter 2), exam papers 2015–2026 (18 different Prolog questions).
+>
 > **Exam weight:** task 1 or task 2 of Part 1, 2–8 points — it appeared in every exam since 2015. Two question families dominate: **(A) formula ↔ Prolog / Horn clauses** and **(B) trace this query through this knowledge base**.
 
 ---

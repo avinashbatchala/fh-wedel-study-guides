@@ -1,5 +1,7 @@
 > **Scope:** artificial neuron, weights and biases, layers, activation functions and their derivatives, forward propagation, loss functions, computational graph, chain rule, backpropagation, gradient descent update, node-based vs. edge-based weights, deep networks, perceptron limits, bias nodes.
+>
 > **Sources:** `WS2024/AAI4.4.pdf` slides 8–26 (the FH source), `AAI4.4exampleBackP.pdf` + `AAI4.4exampleBackPsolved2.pdf` (class example, 2 pages each), `Ref/deeplearningbook/06_mlp.pdf` (**book**), exams 2019–2025.
+>
 > **Exam weight:** Part-2 chapter, examined as "Neuronale Netze": 1–6 points, one numeric task (forward, error, one weight update) plus one concept task (node→edge transformation, deep or not, phases, nonlinearity).
 
 ---

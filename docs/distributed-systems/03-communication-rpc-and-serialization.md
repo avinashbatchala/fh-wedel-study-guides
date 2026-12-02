@@ -1,5 +1,7 @@
 > **Scope:** network layers and encapsulation; why protocols exist; sockets and client/server; message-oriented communication; RPC (stub/skeleton, marshalling, call strategies); the four error semantics; XML-RPC (structure, types, binary, faults); JSON-RPC 2.0 compared; Java RMI; publish/subscribe; Protocol Buffers (.proto, code generation, binary wire format, schema evolution).
+>
 > **Sources:** `DS_03_Communication.pdf` (72 slides, all read), `DS_03a_Protocol-Buffers.pdf` (20 slides), `Exercise_02`–`Exercise_06.pdf`, `XML-RPC-Specification-4p.pdf` `[spec]`, `JSON-RPC-2.0-Specification.pdf` `[spec]`, and exams WS 2019/20 Ex 3 (13 pts), WS 2020/21 Ex 3 (12 pts), WS 2021/22 Ex 4 (4 pts) + Ex 5 (10 pts).
+>
 > **Exam weight:** asked in **3/3** papers — 13, 12 and 14 points. This is the biggest single block of the exam: two of the three papers spend a whole task on RPC error semantics, XML-RPC or Protocol Buffers.
 
 ---

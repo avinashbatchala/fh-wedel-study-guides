@@ -1,5 +1,7 @@
 > **Scope:** constraint satisfaction problems (CSP), search graphs and trees, uninformed and informed search (BFS, DFS, best-first), Dijkstra, A*, admissibility and monotonicity, pruning (partial testing, forward checking), local optimisation (min-conflicts, tabu list, simulated annealing), 8-queens.
+>
 > **Sources:** `AI3.pdf` (37 slides), `AI3GraphSlides.pdf` (3 slides with the exam graphs), `AAI3.pdf` (WS 2024, 39 slides), `AAI3GraphExamples.pdf`, `AISummary_1.pdf` (chapter 3), exams 2015–2026.
+>
 > **Exam weight:** this is the biggest chapter of Part 1 — 2 to 9 points in **every** exam, usually 2–3 tasks: one graph search, one A*/Dijkstra, one CSP/N-queens.
 
 ---

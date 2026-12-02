@@ -1,5 +1,7 @@
 > **Scope:** what a distributed system is and why we build one; why it is hard; classification by hardware and software coupling; requirements; distribution transparency (the most repeated exam item); middleware and its five approaches; CORBA as the worked example; client/server and SOA.
+>
 > **Sources:** `DS_01_Introduction.pdf` (29 slides, all read), `Ch1.md` (earlier prose draft, content only), `Distributed-Systems-Exam-WS201920.pdf` (Ex 1 and Ex 4), `Distributed-Systems-Exam-WS202021.pdf` (Ex 1), `Distributed-Systems-Exam-WS202122.pdf` (Ex 1, Ex 2, Ex 6), Tanenbaum & Van Steen, *Distributed Systems*, 2nd ed. for items marked `[book]`.
+>
 > **Exam weight:** transparency is asked in **3/3** papers (2 points each) — the single most reliable question of the course. Middleware 1/3 (4 points), architecture/SOA 1/3 (8 points), naming service 1/3 (2 points).
 
 ---

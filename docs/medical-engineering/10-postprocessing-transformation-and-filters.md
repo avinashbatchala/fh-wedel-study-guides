@@ -1,5 +1,7 @@
 > **Scope:** volume rendering (LUT, alpha, clipping planes); histograms; geometric transformation (forward vs reverse mapping, homogeneous coordinates, translation/rotation/scaling/shear); interpolation; filtering (box, Gaussian, Laplace, Sobel), convolution arithmetic, border and intensity-range problems.
+>
 > **Sources:** `08/ME-WS2025-09-handout.pdf` (24 pages, printed slides 225–248 = script 5.2e + 5.3a–c), `08/ME-WS2025-09-Exercises.pdf` + `…-Solutions.pdf` (7 questions), and `ME-WS2025-TestExam.pdf` p. 1 (Exercise-3 blueprint).
+>
 > **Exam weight:** Exercise 3 is **10 points** and asks to "outline a scheme … a filter … or make a calculation". This chapter is the main source for that task: the filter workflow, the kernel arithmetic and the transformation matrices are exactly the shapes it can take.
 
 ---

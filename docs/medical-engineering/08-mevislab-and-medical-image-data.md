@@ -1,5 +1,7 @@
 > **Scope:** MeVisLab as a modular framework; ML vs Macro vs Inventor modules; data vs parameter connections; fields and listeners; the minimal 2D network (LocalImage + View2D); Info/Scale/ImageSave; SoCalculator and viewer synchronisation; world coordinates; voxel size; data types, intensity ranges and overflow; memory calculation for a volume; why DICOM needs its own importer.
+>
 > **Sources:** `06/ME-WS2025-07-handout.pdf` (14 pages, printed slides 199–212 = script 5.1 + 5.2a); `06/ME-WS2025-07-Exercises.pdf` + `…-Solutions.pdf` (7 questions); **only the data-type and memory parts** of `07/ME-WS2025-08-handout.pdf` (slides 217–221) and its solutions (week 8). DICOM itself is note 09.
+>
 > **Exam weight:** Exercise-1 true/false material (module colours, connection types, datatypes) and the **10-point Exercise 3**, which can ask exactly this: "outline a scheme …" — a MeVisLab network is a scheme.
 
 ---

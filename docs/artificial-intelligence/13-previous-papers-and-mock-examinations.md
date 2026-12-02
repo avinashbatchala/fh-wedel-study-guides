@@ -1,4 +1,5 @@
 > **Scope:** an index and analysis of the exam material only — no new theory. 23 exam files = 18 distinct exams (16 English files, 7 German files, one byte-identical duplicate and four DE/EN pairs), 18 handwritten solution booklets, plus the Part-3 test exam and exercise sheets.
+>
 > **Sources:** every PDF in `Artificial Intelligence/FinalExams` (41 files), `WS25/KI-WS2025-Test-Exam(-Solution).pdf`, `WS25/part_3_ex_solutions.pdf`, `WS25/KI-WS2025-0x-Exercise.pdf`, and the chapter notes 01–12 for the topic mapping.
 > **How the numbers were produced:** task headings were parsed from the PDF text layer (`Problem N` / `Assignment N` / `Aufgabe N`), then classified into chapters by keyword and spot-checked by hand. Points are quoted only where the paper prints them; `—` means "not verifiable from the file".
 > **⚠ Honest limitation:** the 18 `Lsg*.pdf` booklets are **handwritten scans** (text layer < 20 bytes each). They were rendered at 150 dpi and read page by page, not OCR-parsed in bulk — so "marked answer" claims in chapters 01–12 refer to pages actually read, not to every page of every booklet.

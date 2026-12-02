@@ -1,5 +1,7 @@
 > **Scope:** why Erlang exists (Concurrency Oriented Programming); the language — atoms, tuples, lists, strings, binaries, records, funs, pattern matching, guards, `case`/`if`, recursion; processes — `spawn`, pid, `!`, mailbox, selective `receive`, timeouts; the canonical server pattern; links, exit signals, supervision and "let it crash"; distributed Erlang; bit syntax; communication patterns; filters and pipelines.
+>
 > **Sources:** `DS_05_Erlang.pdf` (27 slides, all read), `DS_06_Erlang_2.pdf` (18 slides, all read), `Exercise_07`–`Exercise_10.pdf`, `bsp.erl`, `ex9.erl`, and all three papers (WS 2019/20 Ex 7, WS 2020/21 Ex 6, WS 2021/22 Ex 7).
+>
 > **Exam weight:** asked in **3/3** papers — 14, 6 and 6 points. The 6-point versions are pure multiple choice and repeat almost verbatim; the 14-point version is an essay on the server pattern plus supervision.
 
 ---

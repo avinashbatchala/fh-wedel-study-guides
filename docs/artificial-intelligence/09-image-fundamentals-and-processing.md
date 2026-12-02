@@ -1,5 +1,7 @@
 > **Scope:** image representation (pixel/voxel, RGB, coordinate systems, spacing), pre-processing, spatial filtering and convolution (box, Gaussian, Sobel, Laplacian, LoG), border and intensity-range problems, and image classification (nearest neighbour, k-NN, linear classifier, features).
+>
 > **Sources:** `WS25/part_3_handouts.pdf` §1 (Prof. Säring, printed pages 6–34; PDF pages 31–68), `WS25/part_3_ex_solutions.pdf`, `WS25/KI-WS2025-01-Exercise.pdf` + `-Solution.pdf`, `WS25/KI-WS2025-Test-Exam.pdf` + `-Solution.pdf`, `Ref/deeplearningbook/09_conv.pdf` (first pages, **[book]**).
+>
 > **Exam weight:** Part 3 (30 min) — Exercise 1 has ~10 True/False items, Exercise 2 has 2–3 in-depth questions, Exercise 3 is a **sketch/calculation** (typical: a box-filter computation or a parameter count). Everything here is Säring's material; the old Part-1 papers do **not** contain it.
 
 ---

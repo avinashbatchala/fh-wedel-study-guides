@@ -1,5 +1,7 @@
 > **Scope:** sequential data and RNN input–output configurations; hidden state, the recurrence, unrolling; character-level language models; seq2seq; BPTT and truncated BPTT; vanishing/exploding gradients and clipping; LSTM cell/hidden state, four gates, update equations, gradient path; RNN vs. LSTM.
+>
 > **Sources:** `WS25/KI-WS2025-04-Handout.pdf` (the RNN deck, printed pp. 122–144 — **note:** `part_3_handouts.pdf` does *not* contain section 4, it jumps from 1.3 to 5.1), `WS25/part_3_ex_solutions.pdf` (Exercise III solutions + test exam), `WS25/KI-WS2025-03-04-Exercise.pdf`, `Ref/deeplearningbook/10_rnn.pdf` (**[book]**).
+>
 > **Exam weight:** Part 3 — True/False on the internal state and weight sharing, Exercise 2.2 (hidden-state formula, two training problems + fixes), and the seq2seq decoder-input question.
 
 ---

@@ -1,5 +1,7 @@
 > **Scope:** why a coordinator is needed; assumptions of election algorithms; the bully algorithm (ELECTION / OK / COORDINATOR, the three cases, simultaneous elections, restart); ring election; mutual exclusion — central server, Ricart–Agrawala, token ring — with messages, delay, fairness and failure behaviour.
+>
 > **Sources:** `DS_08_Coordination.pdf` (18 slides, all read), exams WS 2019/20 Ex 6 and WS 2020/21 Ex 5, Tanenbaum & Van Steen ch. 6 for background where the deck is thin (marked `[book]`).
+>
 > **Exam weight:** **2 of 3** papers — WS 2019/20 Ex 6a (4 pts) and WS 2020/21 Ex 5a (4 pts) ask the *same* bully question; WS 2020/21 adds Ex 5b on simultaneous elections (2 pts). WS 2021/22 has no coordination task.
 
 ---

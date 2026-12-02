@@ -1,5 +1,7 @@
 > **Scope:** knowledge representation and the three dimensions of knowledge quality; the technical-diagnosis interface; symptom-based diagnosis (fault tree vs. decision tree); model-based diagnosis (GDE, component models, fault models); candidate generation (vectors, preference, updates, relevance); conflict generation and ATMS (environments, labels, minimal conflicts); the comparison of the reasoning techniques.
+>
 > **Sources:** `AI4.pdf` (43 slides), `AI4Details.pdf` **slides 1–26 only**, WS 2024 variants `AAI4.1/4.2/4.3/4.3Details/4.4/4.5`, `AAISummary` §4.1–4.5, exams 2015–2026.
+>
 > **Exam weight:** together with chapter 03 this is the largest block of Part 1 — **2 to 9 points per exam**, usually 2–4 separate tasks (classification, fault tree, preferred diagnoses, ATMS labels, pairwise advantages).
 > **Excluded:** `AI4Details.pdf` after slide 26 (value propagation architecture) and the extended diagnostic repair functionality.
 

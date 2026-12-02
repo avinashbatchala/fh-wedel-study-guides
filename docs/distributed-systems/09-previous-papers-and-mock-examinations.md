@@ -1,5 +1,7 @@
 > **Scope:** an index and analysis of the three DS papers only — master table, topic frequency, question bank with model answers, recurring templates, audit, three mocks, a 7-day plan, a formula sheet.
+>
 > **Sources:** `Distributed-Systems-Exam-WS201920.pdf`, `Distributed-Systems-Exam-WS202021.pdf`, `Distributed-Systems-Exam-WS202122.pdf` (all in `Distributed Systems/WS25/Final Exams/`), the ten exercise sheets, and the chapter notes [01](01-introduction-transparency-and-middleware.md)–[08](08-replication-and-consistency.md).
+>
 > **Hard fact:** this course has **no solution booklets, no German versions and no answer keys**. Every answer below is a **model answer derived from the slides**, cross-checked against the chapter notes — never a "marked solution".
 
 ---

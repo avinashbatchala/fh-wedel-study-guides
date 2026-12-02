@@ -1,5 +1,7 @@
 > **Scope:** CT principle and components; projection and back projection; reconstruction (and why filtering is needed); pixel/voxel; Hounsfield units; image quality (high/low contrast); artefacts; advantages, disadvantages and dose; CT vs MRI.
+>
 > **Sources:** `05/ME-WS2025-05-handout.pdf` **pages 1–18 only** (printed slides 126–143, script 4.4 parts 1–2), the **CT block** of `05/ME-WS2025-05-Exercises.pdf` + `…-Solutions.pdf` (4 of the 17 questions), `ME-WS2025-TestExam-Solutions.pdf` items 1.9 and 1.10.
+>
 > **Exam weight:** Exercise 1 items (1.9 back projection, 1.10 CT vs MRI) plus four week-5 questions — components, back projection, Hounsfield units, artefacts. A 25-point section on imaging is possible; CT is the most likely imaging topic because it is in the test exam.
 
 ---

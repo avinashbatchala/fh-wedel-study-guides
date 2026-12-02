@@ -1,5 +1,7 @@
 > **Scope:** segmentation goal and binary masks; thresholding vs region growing (seed, similarity, connectivity); morphological operators (erosion, dilation, opening, closing, structuring element); the complete segmentation pipeline; contours and chain codes (4/8, differential); the Dice coefficient; inter-observer comparison.
+>
 > **Sources:** `09/ME-WS2025-10-handout.pdf` (22 pages, printed slides 249–270 = script 5.4a–d), `09/ME-WS2025-10-Exercises.pdf` + `…-Solutions.pdf` (5 questions), and the lab tasks in the same handout (Dice, Draw3D, chain code).
+>
 > **Exam weight:** Exercise 3 (10 pts) can ask for exactly this — a **dilation/erosion matrix** or a **Dice calculation**. Both are mechanical, both are in the sample solutions, so this is one of the most reliable 10-point tasks in the course.
 
 ---

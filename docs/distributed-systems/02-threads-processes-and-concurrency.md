@@ -1,5 +1,7 @@
 > **Scope:** process = program in execution; process states and their transitions; context switch and PCB; threads — what is shared and what is private; user-level vs kernel-level threads; Java threads; the happens-before relation; data conflicts and `synchronized`; liveness (deadlock, livelock, starvation); server threading architectures; the Exercise-1 counter experiment.
+>
 > **Sources:** `DS_02_Threads_Processes.pdf` (slides 1–27, all read), `Ch1.md` (draft, content only), `Exercise_01.pdf`, `distributed-sys-lab/` (`Counter.java`, `SynchronizedCounter.java`, `Exercise1.java`, `HttpServer.java`), `Java Threads` 3rd ed. for Java API details marked `[book]`, and the three papers (WS 2019/20 Ex 2, WS 2020/21 Ex 2, WS 2021/22 Ex 3).
+>
 > **Exam weight:** asked in **3/3** papers — 3, 10 and 8 points. The process/thread difference is the cheapest point in the whole exam; the five process states with a diagram is the 6–8 point version.
 
 ---

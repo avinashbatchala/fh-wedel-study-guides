@@ -1,5 +1,7 @@
 > **Scope:** why names instead of addresses; name, access point, address, identifier; name spaces (flat vs hierarchical); resolution and the resolver (iterative vs recursive); closure; linking and mounting; naming services (DNS, CORBA, RMI registry); directory services; attribute-based lookup; the bootstrap problem; the Java RMI registry in detail.
+>
 > **Sources:** `DS_04_Naming.pdf` (19 slides, all read), `Distributed-Systems-Exam-WS201920.pdf` Ex 4, and Tanenbaum & Van Steen ch. 5 for the items the deck does not cover (marked `[book, not slides]`).
+>
 > **Exam weight:** asked **once** in the three available papers — WS 2019/20 Ex 4a, **2 points** (`Please explain the purpose of a naming service and how it works.`). WS 2020/21 and WS 2021/22 contain no naming task. Low weight, but a full lecture chapter and cheap points if it appears.
 
 ---

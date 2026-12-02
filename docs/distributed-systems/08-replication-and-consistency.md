@@ -1,4 +1,5 @@
 > **Scope:** why replicate; the consistency problem; the data store model and the course's notation; data-centric models (strict, linearizable, sequential, causal, FIFO); eventual consistency; client-centric models (monotonic reads, monotonic writes, read-your-writes, writes-follow-reads); the Usenet case; replica placement and quorums.
+>
 > **Sources:** `DS_09_Replication.pdf` (22 slides, all read), `Distributed-Systems-Exam-WS201920/202021/202122.pdf` (searched for replication and consistency tasks), Tanenbaum & Van Steen ch. 7 for the models the deck only names (marked `[book]`).
 > **Exam weight: 0 of 3 papers.** WS 2019/20, WS 2020/21 and WS 2021/22 contain **no** replication or consistency task — the only matches are the phrase *replication transparency* in chapter 01 and *eventual outcome* in the election question. This is nevertheless a full lecture chapter (22 slides) and an obvious candidate for the next exam, so it is written to exam standard.
 

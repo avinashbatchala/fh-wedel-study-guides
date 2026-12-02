@@ -1,5 +1,7 @@
 > **Scope:** biosignals and the four stages of biosignal analysis; analogue-to-digital conversion (sampling, sampling theorem, quantization); ultrasound (piezo effect, A/B scan, Doppler, safety); X-ray (production, attenuation, image quality, advantages/disadvantages, DSA).
+>
 > **Sources:** `04/ME-WS2025-04-handout.pdf` (30 pages, printed slides 96–125), `04/ME-WS2025-04-Exercises.pdf` + `…-Solutions.pdf` (7 questions), `ME-WS2025-TestExam-Solutions.pdf` (items 1.6–1.8; question 3.1).
+>
 > **Exam weight:** Exercise 1 items **1.6, 1.7, 1.8** come from this chapter (right/wrong), and **question 3.1** ("outline the four stages of the biosignal analysis") is an Exercise-3 outline task. A 25-point section on signals/US/X-ray is possible, but the test exam used DRG and windowing for section 2.
 
 ---

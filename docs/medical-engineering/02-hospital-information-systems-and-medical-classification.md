@@ -1,5 +1,7 @@
 > **Scope:** information processing system vs process control system; the IPS environment and error checking; data processing; database management in a hospital (concurrency, access, integrity, transactions, backup); the semantic triangle; classification vs nomenclature; coding problems and their two solutions; ICD-10, MeSH, SNOMED and the DRG context.
+>
 > **Sources:** `02/ME-WS2025-02-handout.pdf` (32 pages, printed slides 38–69), `02/ME-WS2025-02-Exercises.pdf` + `…-Solutions.pdf` (10 questions), `ME-WS2025-TestExam-Solutions.pdf` (items 1.4, 1.12, 1.13).
+>
 > **Exam weight:** Exercise 1 material (right/wrong + 1-point free text) — items 1.4, 1.12 and 1.13 of the test exam come from this chapter. Classification vs nomenclature is also a plausible 4–5-point sub-question inside Exercise 2, because it is easy to mark and appears in the sample solutions.
 
 ---

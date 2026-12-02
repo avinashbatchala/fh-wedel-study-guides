@@ -1,6 +1,9 @@
 > **Scope:** supervised vs. unsupervised learning; classification vs. regression; training/validation/test split; generalisation, under-/overfitting as concepts (details ch. 08); feature engineering, encoding (one-hot, dummy), scaling; clustering; k-means and x-means; cross-validation; data mining.
+>
 > **Sources:** `WS2024/AAI4.4.pdf` (38 slides, the FH source), `AAI4.4_Feature_Engineering.pdf` (46 slides, Prof. Annuth), `AAISummary.pdf` §4.4, `Ref/deeplearningbook/05_ml.pdf` (marked "book"), exams 2018–2025.
+>
 > **Exam weight:** Part 2 chapter, examined in the old Part-1 papers as **"Machine Learning" / "Data Mining" / "Feature Engineering"** tasks: 1–6 points, usually one k-means computation plus one concept question.
+>
 > **Note:** this folder has **no dedicated Part-2 slide deck** beyond `AAI4.4`; anything taken from the Deep Learning book or general practice is marked **[book]** or **[general]**.
 
 ---

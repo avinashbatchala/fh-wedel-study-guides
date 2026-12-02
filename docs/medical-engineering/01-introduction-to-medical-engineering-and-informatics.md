@@ -1,5 +1,7 @@
 > **Scope:** what medical informatics is (Shortliffe), evidence-based medicine, the diagnostic-therapeutic cycle, Bemmel's six-level systematization, data → information → knowledge, accuracy vs precision, coding, free text, and the rules for handling data in computers.
+>
 > **Sources:** `01/ME-WS2025-01-Handout.pdf` (27 pages, printed slides 11–37), `01/ME-WS2025-01-Exercises.pdf` + `…-Solutions.pdf` (8 questions with sample solutions), `ME-00-handout.pdf` pp. 4–6 (topics and calendar).
+>
 > **Exam weight:** this chapter feeds **Exercise 1 "Across the lecture"** — right/wrong items (0.5 pt) and 1-point free-text items. It will not carry a 25-point section question on its own; the section questions in the test exam are DRG and windowing.
 
 ---

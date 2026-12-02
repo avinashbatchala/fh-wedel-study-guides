@@ -1,5 +1,7 @@
 > **Scope:** DICOM as a standard and as a file (header + pixel data); why a DICOM series is not a photo; image size, spacing and measurement; data types, intensity ranges and overflow; window/level, the transfer function and the LUT; the int8 maximum.
+>
 > **Sources:** `07/ME-WS2025-08-handout.pdf` (12 pages, printed slides 213–224 = script 5.2b–5.2d), `07/ME-WS2025-08-Exercises.pdf` + `…-Solutions.pdf` (8 questions), and **test-exam question 2.2** with its solution (2 + 1 + 2 points).
+>
 > **Exam weight:** **test-exam question 2.2 is windowing, 5 points** (why window/level · what you need for a good level · max intensity of int8). This chapter is one of the two section questions printed in the test exam — high priority.
 
 ---

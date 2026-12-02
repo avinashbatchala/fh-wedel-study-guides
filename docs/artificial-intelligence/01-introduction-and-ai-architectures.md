@@ -1,5 +1,7 @@
 > **Scope:** definition and goals of AI, Turing test, application domains, symbolic vs. statistical AI, the four base architectures (XPS, MBR, CBR, KBS), classification of AI techniques, advantages and disadvantages.
+>
 > **Sources:** `AI1.pdf` (30 slides), `AI1KBS.pdf` (5 slides), `AAI1.pdf` (WS 2024 variant, identical content), `AISummary_1.pdf`, exam papers 2015–2026.
+>
 > **Exam weight:** Part 1 question 1 ("KI allgemein" / "AI in general") is this chapter, and it appeared in nearly every exam from 2015 to 2026 — worth 1–7 points, sometimes half of them for the KBS architecture alone.
 
 ---

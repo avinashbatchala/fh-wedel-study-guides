@@ -1,5 +1,7 @@
 > **Scope:** functional vs morphological imaging; radionuclides, radiotracers and their requirements; the three radionuclide techniques (static/dynamic planar scintigraphy, SPECT, PET); the gamma camera (collimator → scintillator → photomultiplier → computer); annihilation and 511 keV coincidence detection; PET problems and applications; PET/CT; limitations.
+>
 > **Sources:** `05/ME-WS2025-05-handout.pdf` **pages 45–72 only** (printed slides 170–197, script 4.6 parts 1–2); the **nuclear-medicine block** of `05/ME-WS2025-05-Exercises.pdf` + `…-Solutions.pdf` (6 questions, week 5).
+>
 > **Exam weight:** the week-5 questions (three techniques, gamma-ray T/F, radiotracer requirements, camera components, scintillator, annihilation). **No test-exam item covers nuclear medicine** — the test exam's 1.10 is CT vs MRI, and the "gamma rays" T/F is week-5 exercise 13, not a test-exam item.
 
 ---
