@@ -1,0 +1,118 @@
+site_name: FH Wedel Study Guides
+site_description: Exam prep, chapter guides and question banks for FH Wedel courses.
+site_url: https://avinashbatchala.github.io/fh-wedel-study-guides/
+repo_url: https://github.com/avinashbatchala/fh-wedel-study-guides
+repo_name: avinashbatchala/fh-wedel-study-guides
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - meta
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Exam Schedule: exam-schedule.md
+  - About: about.md
+  - Artificial Intelligence:
+      - Overview: artificial-intelligence/index.md
+      - Exam Prep: artificial-intelligence/exam-prep.md
+      - 01. Introduction and AI Architectures: artificial-intelligence/01-introduction-and-ai-architectures.md
+      - 02. Logic Programming and Prolog: artificial-intelligence/02-logic-programming-and-prolog.md
+      - 03. Algorithmic Methods of AI: artificial-intelligence/03-algorithmic-methods-of-ai.md
+      - 04. Knowledge-Based Systems: artificial-intelligence/04-knowledge-based-systems.md
+      - 05. Ant Algorithms and Swarm Intelligence: artificial-intelligence/05-ant-algorithms-and-swarm-intelligence.md
+      - 06. Machine Learning Foundations: artificial-intelligence/06-machine-learning-foundations.md
+      - 07. Neural Networks and Backpropagation: artificial-intelligence/07-neural-networks-and-backpropagation.md
+      - 08. Optimization and Regularization: artificial-intelligence/08-optimization-and-regularization.md
+      - 09. Image Fundamentals and Processing: artificial-intelligence/09-image-fundamentals-and-processing.md
+      - 10. CNNs and CNN Architectures: artificial-intelligence/10-cnns-and-cnn-architectures.md
+      - 11. Recurrent Neural Networks and LSTM: artificial-intelligence/11-recurrent-neural-networks-and-lstm.md
+      - 12. Attention and Vision Transformers: artificial-intelligence/12-attention-and-vision-transformers.md
+      - 13. Previous Papers and Mock Examinations: artificial-intelligence/13-previous-papers-and-mock-examinations.md
+  - Medical Engineering:
+      - Overview: medical-engineering/index.md
+      - Exam Prep: medical-engineering/exam-prep.md
+      - 01. Introduction to Medical Engineering and Informatics: medical-engineering/01-introduction-to-medical-engineering-and-informatics.md
+      - 02. Hospital Information Systems and Medical Classification: medical-engineering/02-hospital-information-systems-and-medical-classification.md
+      - 03. DRG and the Patient Record: medical-engineering/03-drg-and-the-patient-record.md
+      - 04. Biomedical Signals, Ultrasound and X-ray: medical-engineering/04-biomedical-signals-ultrasound-and-x-ray.md
+      - 05. Computed Tomography: medical-engineering/05-computed-tomography.md
+      - 06. Magnetic Resonance Imaging: medical-engineering/06-magnetic-resonance-imaging.md
+      - 07. Nuclear Medicine: medical-engineering/07-nuclear-medicine.md
+      - 08. MeVisLab and Medical Image Data: medical-engineering/08-mevislab-and-medical-image-data.md
+      - 09. DICOM and Image Visualization: medical-engineering/09-dicom-and-image-visualization.md
+      - 10. Postprocessing, Transformation and Filters: medical-engineering/10-postprocessing-transformation-and-filters.md
+      - 11. Segmentation and Morphometry: medical-engineering/11-segmentation-and-morphometry.md
+      - 12. Test Exam and Question Bank: medical-engineering/12-test-exam-and-question-bank.md
+  - Distributed Systems:
+      - Overview: distributed-systems/index.md
+      - Exam Prep: distributed-systems/exam-prep.md
+      - 01. Introduction, Transparency and Middleware: distributed-systems/01-introduction-transparency-and-middleware.md
+      - 02. Threads, Processes and Concurrency: distributed-systems/02-threads-processes-and-concurrency.md
+      - 03. Communication, RPC and Serialization: distributed-systems/03-communication-rpc-and-serialization.md
+      - 04. Naming and Naming Services: distributed-systems/04-naming-and-naming-services.md
+      - 05. Erlang: distributed-systems/05-erlang.md
+      - 06. Synchronisation and Clocks: distributed-systems/06-synchronisation-and-clocks.md
+      - 07. Coordination and Elections: distributed-systems/07-coordination-and-elections.md
+      - 08. Replication and Consistency: distributed-systems/08-replication-and-consistency.md
+      - 09. Previous Papers and Mock Examinations: distributed-systems/09-previous-papers-and-mock-examinations.md
