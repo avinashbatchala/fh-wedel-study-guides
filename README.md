@@ -91,4 +91,4 @@ material. See [About](docs/about.md) for the accuracy caveats per course.
 The study-guide content is shared under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Exam
 questions and quoted slide material remain the property of their respective
-owners. The build scripts may be reused freely.
+owners. The build scripts in `tools/` are MIT-licensed.
