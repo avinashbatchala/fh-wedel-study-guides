@@ -429,7 +429,7 @@ def write_course_index(course: Course, names: list[str], target: Path) -> None:
 def write_site_index(out: Path, courses: list[Course]) -> None:
     lines = [
         "---",
-        "title: FH Wedel Study Guides",
+        "title: Home",
         "---",
         "",
         "# FH Wedel Study Guides",

@@ -1,5 +1,5 @@
 ---
-title: FH Wedel Study Guides
+title: Home
 ---
 
 # FH Wedel Study Guides
